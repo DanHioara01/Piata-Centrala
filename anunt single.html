@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anunțuri singure</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    
+  <nav class="navbar">
+    <a href="index.html" class="navbar-logo">ÎMCPC</a>
+
+    <!-- Links desktop -->
+    <ul class="navbar-links">
+      <li><a href="index.html">Acasă</a></li>
+      <li><a href="about.html">Despre noi</a></li>
+      <li><a href="transparenta.html">Transparență</a></li>
+      <li><a href="anunturi.html">Anunțuri</a></li>
+      <li><a href="sectoare.html">Sectoare</a></li>
+      <li><a href="contacte.html">Contacte</a></li>
+    </ul>
+
+   <div class="navbar-lang-switcher">
+  <button type="button" class="navbar-lang" id="langBtn">Ro ▾</button>
+  <div class="navbar-lang-menu" id="langMenu">
+    <a href="#" data-lang="ro">Română</a>
+    <a href="#" data-lang="ru">Русский</a>
+    <a href="#" data-lang="en">English</a>
+  </div>
+</div>
+
+    <!-- Hamburger — vizibil doar pe mobil -->
+    <button class="navbar-hamburger" id="hamburgerBtn" aria-label="Deschide meniu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Dropdown mobil -->
+    <div class="navbar-mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="despre noi.html">Despre noi</a></li>
+        <li><a href="transparenta.html">Transparență</a></li>
+        <li><a href="anunturi.html">Anunțuri</a></li>
+        <li><a href="sectoare.html">Sectoare</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page-wrapper">
+    <div class="container">
+      <section class="inner-page">
+        <div class="single-announcement-layout">
+
+          <article class="single-announcement-main">
+            <img src="assets/img/Rectangle 1.png" alt="Anunț piață" class="single-announcement-hero">
+
+            <div class="single-announcement-meta">23.03.2026</div>
+
+            <h1 class="single-announcement-title">Program special de activitate în perioada sărbătorilor de primăvară</h1>
+
+            <div class="single-announcement-content">
+              <p>Administrația Pieței Centrale Cahul informează comercianții și vizitatorii că, în perioada sărbătorilor de primăvară, programul de activitate al pieței va fi modificat temporar.</p>
+
+              <p>În intervalul 20 martie – 25 martie 2026, Piața Centrală va activa după următorul program:</p>
+
+              <ul>
+                <li>20–22 martie: 06:00 – 17:00</li>
+                <li>23 martie: 06:00 – 14:00</li>
+                <li>24 martie: închis</li>
+                <li>25 martie: program normal</li>
+              </ul>
+
+              <p>Modificările sunt stabilite pentru a asigura buna organizare a activității comerciale și pentru a permite desfășurarea lucrărilor de salubrizare și întreținere.</p>
+
+              <p>Rugăm comercianții să respecte programul stabilit, iar vizitatorii să țină cont de aceste schimbări atunci când planifică vizita în piață.</p>
+
+              <p>Vă mulțumim pentru înțelegere.</p>
+            </div>
+
+            <div class="single-announcement-gallery">
+              <img src="assets/img/Rectangle 9.png" alt="Galerie piață">
+              <img src="assets/img/Rectangle 1-4.png" alt="Galerie piață">
+              <img src="assets/img/Rectangle 1-2.png" alt="Galerie piață">
+              <img src="assets/img/Rectangle 10.png" alt="Galerie piață">
+            </div>
+
+            <div class="single-announcement-footer">
+              <a href="#" class="single-announcement-tag">Program de activitate martie</a>
+
+              <div class="single-announcement-share">
+                <span>Distribuie anunțul:</span>
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Instagram">i</a>
+                <a href="#" aria-label="Telegram">t</a>
+                <a href="#" aria-label="WhatsApp">w</a>
+                <a href="#" aria-label="Link">•</a>
+              </div>
+            </div>
+          </article>
+
+<aside class="sidebar">
+  <div class="sidebar-card"></div>
+  <div class="sidebar-card"></div>
+  <div class="sidebar-card"></div>
+</aside>
+
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <div class="footer-brand-logo">ÎMCPC</div>
+        <p>Întreprinderea Municipală<br>Cahul Piața Centrală</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigare</h4>
+        <ul>
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="despre noi.html">Despre noi</a></li>
+          <li><a href="transparenta.html">Transparență</a></li>
+          <li><a href="anunturi.html">Anunțuri</a></li>
+          <li><a href="sectoare.html">Sectoare</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Program de lucru</h4>
+        <p>
+          Marți – Duminică: 07:00 – 15:00<br>
+          Luni: Zi liberă
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright © 2026 Întreprinderea Municipală Cahul Piața Centrală. Toate drepturile rezervate. Website creat de <a href="#">fortal.md</a></p>
+    </div>
+  </footer>
+
+<script>
+const btn = document.getElementById('hamburgerBtn');
+  const menu = document.getElementById('mobileMenu');
+  const langBtn = document.getElementById('langBtn');
+  const langMenu = document.getElementById('langMenu');
+
+  if (btn && menu) {
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      menu.classList.toggle('open');
+      btn.classList.toggle('active');
+    });
+
+    menu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        menu.classList.remove('open');
+        btn.classList.remove('active');
+      });
+    });
+  }
+
+  if (langBtn && langMenu) {
+    langBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      langMenu.classList.toggle('open');
+    });
+
+    langMenu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        langBtn.textContent = this.dataset.lang.toUpperCase() + ' ▾';
+        langMenu.classList.remove('open');
+      });
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    if (btn && menu && !btn.contains(e.target) && !menu.contains(e.target)) {
+      menu.classList.remove('open');
+      btn.classList.remove('active');
+    }
+
+    if (langBtn && langMenu && !langBtn.contains(e.target) && !langMenu.contains(e.target)) {
+      langMenu.classList.remove('open');
+    }
+  });
+  </script>
+
+</body>
+</html>
